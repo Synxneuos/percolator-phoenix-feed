@@ -1,0 +1,18 @@
+percolator-phoenix-feed
+Copyright 2026 Synxneuos
+
+This repository contains files derived from aeyakovenko/percolator-lean (Copyright 2026 percolator-lean contributors,
+Apache License 2.0), commit 54c7ebe6:
+
+  svm-tests/src/world.rs
+  svm-tests/src/new_market.rs
+  svm-tests/src/lib.rs (the helpers)
+  svm-tests/fixtures/Records.lean (unchanged)
+
+Changes: the Core that is loaded, where the records are read, and one helper more.
+
+svm-tests/fixtures also holds bytes copied from Solana mainnet for the tests: Percolator's Core
+(5wKJyhyfQg7gWXkk6s8pMCCLBAFwzXJgsDNozaDDsGcp) and oracle adapter (9Lcm7g1dEnyxr1d2LMoaKiU98tMZfBLhHwAiYfTERn1D), and
+Phoenix's PerpAssetMap (2nHGAaEw3D5dd4hVueaUNoygkQFmoeKqRQWnSPqSMFUC) at two slots.
+
+The layout of that account is from Ellipsis-Labs/rise-public, rust/accounts/src/perp_asset_map, commit e181622.
